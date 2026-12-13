@@ -1,0 +1,15 @@
+# Tirbar
+
+> Tirbar supplies independent pre-match series win probabilities for professional Brawl Stars esports through a private, licensed API.
+
+## Public resources
+
+- [Product (English)](https://tirbar.pl/)
+- [Product (Polish)](https://tirbar.pl/pl/)
+- [API overview (English)](https://tirbar.pl/api-overview/)
+- [API overview (Polish)](https://tirbar.pl/pl/api-overview/)
+- [Product catalog](https://tirbar.pl/product.json)
+- [Informational OpenAPI](https://tirbar.pl/openapi.json)
+- [Fictional JSON response](https://tirbar.pl/demo-response.json)
+
+Commercial inquiries: contact@tirbar.pl. Pricing on request.
