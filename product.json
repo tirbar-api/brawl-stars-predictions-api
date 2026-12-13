@@ -1,0 +1,138 @@
+{
+  "schema_version": "1.0",
+  "product_id": "tirbar-brawl-stars-series-probabilities",
+  "updated_at": "2026-12-13",
+  "name": "Tirbar",
+  "coverage": {
+    "season": 2027,
+    "status": "planned",
+    "regions": [
+      "International",
+      "EMEA",
+      "NA",
+      "SA",
+      "APAC"
+    ],
+    "competitions": [
+      "World Finals",
+      "Brawl Cup",
+      "Split 1 · Group Stage 1",
+      "Split 1 · Group Stage 2",
+      "Split 2 · Group Stage 1",
+      "Split 2 · Group Stage 2",
+      "Mid-Season Playoffs",
+      "Regional Playoffs"
+    ]
+  },
+  "licensing": {
+    "pricing": "Contact for pricing",
+    "pricing_model": "Custom B2B licensing",
+    "commercial_terms": "Individually negotiated",
+    "currency": "EUR",
+    "purchase_method": "Request a quote",
+    "pilot_access": "Available upon request, subject to approval"
+  },
+  "descriptions": {
+    "en": "Tirbar supplies independent pre-match series win probabilities for professional Brawl Stars esports through a private, licensed API.",
+    "pl": "Tirbar dostarcza niezależne prawdopodobieństwa zwycięstwa przed profesjonalnymi seriami Brawl Stars przez prywatne, licencjonowane API."
+  },
+  "audiences": [
+    "Sportsbooks",
+    "Trading teams",
+    "Data providers",
+    "Esports publishers"
+  ],
+  "independence": "Tirbar estimates each team's chance of winning with its own forecasting model. The feed contains model probabilities rather than collected bookmaker odds.",
+  "evaluation": {
+    "type": "historical_d1_benchmark",
+    "season": 2026,
+    "model_label": "Tirbar Model 1",
+    "series": 321,
+    "cohort": [
+      "World Finals",
+      "Brawl Cup",
+      "LCQ",
+      "Challengers",
+      "Monthly Finals"
+    ],
+    "log_loss": 0.56563,
+    "brier_score": 0.19336,
+    "winner_accuracy_percent": 70.56,
+    "brier_skill_score_percent": 22.66,
+    "brier_skill_reference": "constant 50/50",
+    "ece_percentage_points": 2.17,
+    "calibration": [
+      [
+        0,
+        20,
+        0.1215,
+        0.1
+      ],
+      [
+        1,
+        54,
+        0.3209259259259259,
+        0.37037037037037035
+      ],
+      [
+        2,
+        97,
+        0.5035051546391751,
+        0.5257731958762887
+      ],
+      [
+        3,
+        88,
+        0.6944318181818182,
+        0.6931818181818182
+      ],
+      [
+        4,
+        62,
+        0.8616129032258064,
+        0.8870967741935484
+      ]
+    ],
+    "method": "The D−1 replay uses match results from calendar dates strictly before the date of each evaluated series. Matchups and lineups come from the historical archive.",
+    "limitations": "The archive does not consistently establish when inputs and later corrections became available. Some pairings depended on results from earlier that day. These figures describe a historical reconstruction.",
+    "benchmark_context": "The historical benchmark measures forecast quality. Live forecast delivery and lead time require separate measurement."
+  },
+  "integration": {
+    "method": "GET",
+    "path": "/client/v1/forecasts",
+    "max_snapshot_items": 200,
+    "retry_after_seconds": 60,
+    "auth": "Company API key in the Authorization: Bearer header",
+    "response_type": "application/json",
+    "links": {
+      "documentation": "https://tirbar.pl/api-overview/",
+      "specification": "https://tirbar.pl/openapi.json",
+      "fictional_response": "https://tirbar.pl/demo-response.json"
+    }
+  },
+  "api_availability": {
+    "publication_status": "not_published",
+    "monitoring_started_at": "2026-12-12T17:16:00+01:00",
+    "minimum_complete_days_for_review": 30,
+    "published_aggregate": null
+  },
+  "inquiries": {
+    "email": "contact@tirbar.pl",
+    "non_binding": true,
+    "manual_approval": true,
+    "fields": [
+      "Organisation",
+      "Work email",
+      "Competitions",
+      "Regions",
+      "Expected access period",
+      "Intended use",
+      "Redistribution (if applicable)",
+      "Number of brands or platforms (if applicable)",
+      "Preferred start date",
+      "Interested in a pilot?"
+    ],
+    "quote": "mailto:contact@tirbar.pl?subject=Tirbar%20%7C%20Request%20a%20quote&body=Organisation%20%0D%0AWork%20email%20%0D%0ACompetitions%20%0D%0ARegions%20%0D%0AExpected%20access%20period%20%0D%0AIntended%20use%20%0D%0ARedistribution%20%28if%20applicable%29%20%0D%0ANumber%20of%20brands%20or%20platforms%20%28if%20applicable%29%20%0D%0APreferred%20start%20date%20%0D%0AInterested%20in%20a%20pilot%3F%20",
+    "pilot": "mailto:contact@tirbar.pl?subject=Tirbar%20%7C%20Request%20a%20pilot&body=Organisation%20%0D%0AWork%20email%20%0D%0ACompetitions%20%0D%0ARegions%20%0D%0AExpected%20access%20period%20%0D%0AIntended%20use%20%0D%0ARedistribution%20%28if%20applicable%29%20%0D%0ANumber%20of%20brands%20or%20platforms%20%28if%20applicable%29%20%0D%0APreferred%20start%20date%20%0D%0AInterested%20in%20a%20pilot%3F%20Yes"
+  }
+}
